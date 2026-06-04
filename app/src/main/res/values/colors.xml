@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Dark Theme Palette -->
+    <color name="dark_bg">#121212</color>
+    <color name="dark_card">#1E1E1E</color>
+    <color name="neon_green">#CCFF00</color> <!-- Яркий вело-лайм -->
+    <color name="soft_gray">#9E9E9E</color>
+    
+    <!-- Velo Colors -->
+    <color name="velo_green">#4CAF50</color>
+    <color name="velo_dark_green">#1B5E20</color>
+    <color name="velo_accent">#FFC107</color>
+    
+    <!-- Gradients -->
+    <color name="grad_start">#2E7D32</color>
+    <color name="grad_end">#1B5E20</color>
+</resources>

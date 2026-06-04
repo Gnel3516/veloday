@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "890764260645",
+    "firebase_url": "https://velo-day-8befa-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "velo-day-8befa",
+    "storage_bucket": "velo-day-8befa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890764260645:android:c149e0f70d52b94ae956cc",
+        "android_client_info": {
+          "package_name": "com.example.veloday"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4oDY1yxGAOWN67LER20MhNJAC7E-wQZs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

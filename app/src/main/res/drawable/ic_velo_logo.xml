@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Внешнее кольцо (шина) -->
+    <path
+        android:pathData="M50,10 A40,40 0 1,0 90,50 A40,40 0 0,0 50,10 Z M50,18 A32,32 0 1,1 18,50 A32,32 0 0,1 50,18 Z"
+        android:fillColor="@color/neon_green" />
+    <!-- Внутренний акцент (молния/скорость) -->
+    <path
+        android:pathData="M45,35 L65,50 L45,65 L50,50 Z"
+        android:fillColor="@color/white" />
+</vector>
